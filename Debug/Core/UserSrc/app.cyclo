@@ -1,0 +1,15 @@
+../Core/UserSrc/app.c:63:5:ADG2128_SwRst	2
+../Core/UserSrc/app.c:72:10:GetMCUIntFlag	1
+../Core/UserSrc/app.c:77:10:ClrMCUIntFlag	1
+../Core/UserSrc/app.c:83:6:configMeasurement	4
+../Core/UserSrc/app.c:110:6:ParseResultMode	7
+../Core/UserSrc/app.c:139:9:ParseConfig	7
+../Core/UserSrc/app.c:180:9:ParseQuery	7
+../Core/UserSrc/app.c:220:6:SendResultUint32	2
+../Core/UserSrc/app.c:231:6:SendResultFloat32	2
+../Core/UserSrc/app.c:242:6:SendResultIeee754	2
+../Core/UserSrc/app.c:255:6:SendResult	7
+../Core/UserSrc/app.c:283:6:MuxSupportedElectrodeCounts	1
+../Core/UserSrc/app.c:291:6:AD5940BiaStructInit	1
+../Core/UserSrc/app.c:319:10:generateSwitchCombination	7
+../Core/UserSrc/app.c:349:5:app_main	23

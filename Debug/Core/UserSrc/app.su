@@ -1,0 +1,15 @@
+../Core/UserSrc/app.c:63:5:ADG2128_SwRst	24	static
+../Core/UserSrc/app.c:72:10:GetMCUIntFlag	4	static
+../Core/UserSrc/app.c:77:10:ClrMCUIntFlag	4	static
+../Core/UserSrc/app.c:83:6:configMeasurement	40	static
+../Core/UserSrc/app.c:110:6:ParseResultMode	40	static
+../Core/UserSrc/app.c:139:9:ParseConfig	48	static
+../Core/UserSrc/app.c:180:9:ParseQuery	48	static
+../Core/UserSrc/app.c:220:6:SendResultUint32	24	static
+../Core/UserSrc/app.c:231:6:SendResultFloat32	24	static
+../Core/UserSrc/app.c:242:6:SendResultIeee754	24	static
+../Core/UserSrc/app.c:255:6:SendResult	56	static
+../Core/UserSrc/app.c:283:6:MuxSupportedElectrodeCounts	8	static
+../Core/UserSrc/app.c:291:6:AD5940BiaStructInit	16	static
+../Core/UserSrc/app.c:319:10:generateSwitchCombination	40	static
+../Core/UserSrc/app.c:349:5:app_main	136	static

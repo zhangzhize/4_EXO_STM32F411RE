@@ -1,0 +1,24 @@
+{
+    "files.associations": {
+        "stm32_hal.h": "c",
+        "parameters.h": "c",
+        "stm32_uart.h": "c",
+        "stm32_irq.h": "c",
+        "stm32f4xx_hal.h": "c",
+        "no_os_gpio.h": "c",
+        "stm32_spi.h": "c",
+        "stm32_gpio.h": "c",
+        "stm32_dma.h": "c",
+        "no_os_delay.h": "c",
+        "no_os_spi.h": "c",
+        "main.h": "c",
+        "app.h": "c",
+        "no_os_uart.h": "c",
+        "stm32f4xx_hal_conf.h": "c",
+        "no_os_error.h": "c",
+        "stm32_uart_stdio.h": "c",
+        "ad5940.h": "c",
+        "mux_board.h": "c",
+        "vofa.h": "c"
+    }
+}

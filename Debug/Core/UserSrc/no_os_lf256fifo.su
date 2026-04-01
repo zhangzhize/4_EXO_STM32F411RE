@@ -1,0 +1,7 @@
+../Core/UserSrc/no_os_lf256fifo.c:53:5:lf256fifo_init	24	static
+../Core/UserSrc/no_os_lf256fifo.c:78:6:lf256fifo_is_full	16	static
+../Core/UserSrc/no_os_lf256fifo.c:89:6:lf256fifo_is_empty	16	static
+../Core/UserSrc/no_os_lf256fifo.c:100:5:lf256fifo_read	16	static
+../Core/UserSrc/no_os_lf256fifo.c:117:5:lf256fifo_write	16	static
+../Core/UserSrc/no_os_lf256fifo.c:133:6:lf256fifo_flush	16	static
+../Core/UserSrc/no_os_lf256fifo.c:143:6:lf256fifo_remove	16	static

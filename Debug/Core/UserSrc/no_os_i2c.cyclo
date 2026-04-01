@@ -1,0 +1,6 @@
+../Core/UserSrc/no_os_i2c.c:52:9:no_os_i2c_init	8
+../Core/UserSrc/no_os_i2c.c:86:9:no_os_i2cbus_init	2
+../Core/UserSrc/no_os_i2c.c:113:9:no_os_i2c_remove	5
+../Core/UserSrc/no_os_i2c.c:131:6:no_os_i2cbus_remove	4
+../Core/UserSrc/no_os_i2c.c:159:9:no_os_i2c_write	4
+../Core/UserSrc/no_os_i2c.c:190:9:no_os_i2c_read	4

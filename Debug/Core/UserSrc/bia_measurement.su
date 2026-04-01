@@ -1,0 +1,10 @@
+../Core/UserSrc/bia_measurement.c:88:5:AppBiaGetCfg	16	static
+../Core/UserSrc/bia_measurement.c:97:5:AppBiaCtrl	120	static
+../Core/UserSrc/bia_measurement.c:182:12:AppBiaSeqCfgGen	272	static
+../Core/UserSrc/bia_measurement.c:347:12:AppBiaSeqMeasureGen	80	static
+../Core/UserSrc/bia_measurement.c:484:12:AppBiaRtiaCal	120	static
+../Core/UserSrc/bia_measurement.c:533:5:AppBiaInit	64	static
+../Core/UserSrc/bia_measurement.c:652:12:AppEITRegModify	24	static
+../Core/UserSrc/bia_measurement.c:670:6:signExtend18To32	24	static
+../Core/UserSrc/bia_measurement.c:682:14:computeImpedance	72	static
+../Core/UserSrc/bia_measurement.c:724:5:AppBiaISR	40	static

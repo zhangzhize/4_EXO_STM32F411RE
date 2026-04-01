@@ -1,0 +1,7 @@
+../Core/UsrSrc/stm32_uart_stdio.c:56:6:no_os_uart_stdio	16	static
+../Core/UsrSrc/stm32_uart_stdio.c:68:5:_isatty	16	static
+../Core/UsrSrc/stm32_uart_stdio.c:77:5:_write	32	static
+../Core/UsrSrc/stm32_uart_stdio.c:94:5:_close	16	static
+../Core/UsrSrc/stm32_uart_stdio.c:103:5:_lseek	24	static
+../Core/UsrSrc/stm32_uart_stdio.c:113:5:_read	32	static
+../Core/UsrSrc/stm32_uart_stdio.c:130:5:_fstat	16	static
